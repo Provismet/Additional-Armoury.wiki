@@ -1,0 +1,1 @@
+Wiki currently work in progress, so the [README](https://github.com/Provismet/Additional-Armoury/blob/1.20/README.md) for more information.
